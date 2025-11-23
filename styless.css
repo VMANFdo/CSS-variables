@@ -1,0 +1,19 @@
+:root{
+    --clr-dark: #121212;
+    --clr-light : #ffffff;
+    --clr-slate: #708090;
+    --clr-primary : #1e90ff;
+}
+
+body {
+    background-color: var(--clr-dark);
+}
+
+.title {
+    color : var(--clr-slight)
+}
+
+.description {
+  color: var(--clr-light);
+}
+
